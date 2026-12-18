@@ -1,0 +1,17 @@
+{
+  "name": "dat-unit-price-elasticity-analysis",
+  "displayName": "Estimating Price Elasticity and Margin Impact from Historical Sales (Ước lượng độ co giãn giá và tác động biên lợi nhuận từ dữ liệu bán hàng)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-unit-price-elasticity-analysis",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Estimating Price Elasticity and Margin Impact from Historical Sales | Ước lượng độ co giãn giá và tác động biên lợi nhuận từ dữ liệu bán hàng - Ước lượng độ co giãn của cầu theo giá từ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-unit-price-elasticity-analysis (Ước lượng độ co giãn giá và tác động biên lợi nhuận từ dữ liệu bán hàng) to my current task",
+    "Validate inputs and checklist for dat-unit-price-elasticity-analysis"
+  ]
+}
